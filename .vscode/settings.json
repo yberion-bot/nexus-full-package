@@ -1,0 +1,4 @@
+{
+    "chat.agent.maxRequests": 255,
+    "CodeGPT.apiKey": "OpenAI"
+}

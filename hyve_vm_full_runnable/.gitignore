@@ -1,0 +1,17 @@
+# Ignore common private key and credential files
+*.pem
+*.key
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.p12
+*.jks
+.env
+.env.local
+credentials
+secrets.json
+logs/
+node_modules/
+__pycache__/
+.pytest_cache/

@@ -1,0 +1,48 @@
+@echo off
+:: ========================================================
+:: Yberion Local LLM Stack Launcher (WSL + Docker)
+:: ========================================================
+
+:: 1️⃣ Prüfen, ob WSL aktiv ist
+echo Prüfe WSL-Verfügbarkeit...
+wsl -l >nul 2>&1
+IF ERRORLEVEL 1 (
+    echo WSL ist nicht installiert oder aktiviert! Abbruch.
+    pause
+    exit /b 1
+)
+
+:: 2️⃣ Repository-Pfad setzen
+SET REPO_PATH=%~dp0yberion-dashboard
+
+:: 3️⃣ Repository klonen, falls nicht vorhanden
+IF NOT EXIST "%REPO_PATH%" (
+    echo Klone Yberion-Repo...
+    git clone <repo-url> "%REPO_PATH%"
+)
+
+:: 4️⃣ In Repo wechseln
+cd /d "%REPO_PATH%"
+
+:: 5️⃣ Docker Compose Build & Deploy starten
+echo Starte Docker Compose Deployment...
+wsl docker-compose up -d --build
+
+:: 6️⃣ Kurze Wartezeit für Services
+echo Warte 5 Sekunden bis Services hochfahren...
+timeout /t 5 /nobreak >nul
+
+:: 7️⃣ Dashboard im Browser öffnen
+echo Oeffne Dashboard im Standard-Browser...
+start http://localhost:5055/dashboard
+
+:: 8️⃣ Optional: Logs anzeigen (falls gewuenscht)
+echo Logs anzeigen? (J/N)
+set /p SHOWLOGS=
+if /i "%SHOWLOGS%"=="J" (
+    wsl docker-compose logs -f
+)
+
+echo Fertig! Yberion Dashboard sollte laufen.
+pause
+exit /b 0

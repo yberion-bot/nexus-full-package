@@ -1,0 +1,12 @@
+services:
+  js-diff-scripts:
+    build:
+      context: ./Diff-Scripts
+      dockerfile: ../Diff-ScriptsDockerfile
+    container_name: js-diff-scripts
+    restart: unless-stopped
+    init: true
+    # env_file: ./Diff-Scripts/.env  # Uncomment if .env file exists
+    # No ports exposed by default; override CMD or use docker run ... node <script.js> as needed
+    # Add volumes if persistent data is required by scripts
+    # Add depends_on if you add external services

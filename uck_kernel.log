@@ -1,0 +1,219 @@
+[2025-12-06 19:52:11,608] UCK [INFO]: Yberion OS Orchestrator initialized (headless=False)
+[2025-12-06 19:52:11,608] UCK [INFO]: ============================================================
+[2025-12-06 19:52:11,608] UCK [INFO]: Starting Yberion OS...
+[2025-12-06 19:52:11,609] UCK [INFO]: ============================================================
+[2025-12-06 19:52:11,609] UCK [INFO]: Initializing UCK Kernel...
+[2025-12-06 19:52:11,609] UCK [INFO]: ContextManager initialized (max 512 MB)
+[2025-12-06 19:52:11,609] UCK [INFO]: TaskQueue initialized with 4 workers
+[2025-12-06 19:52:11,609] UCK [INFO]: MetricsCollector initialized
+[2025-12-06 19:52:11,609] UCK [INFO]: UCKernel initialized
+[2025-12-06 19:52:11,609] UCK [INFO]: UCKernel started
+[2025-12-06 19:52:11,612] UCK [INFO]: Registering agents...
+[2025-12-06 19:52:11,612] UCK [INFO]: Agent registered: senior-1 (archetype: Senior)
+[2025-12-06 19:52:11,612] UCK [INFO]: Agent registered: junior-1 (archetype: Junior)
+[2025-12-06 19:52:11,612] UCK [INFO]: Agent registered: sentinel-1 (archetype: Sentinel)
+[2025-12-06 19:52:11,612] UCK [INFO]: Agent registered: git-agent-1 (archetype: GitAgent)
+[2025-12-06 19:52:11,613] UCK [WARNING]: PyQt5 not available; running in headless mode
+[2025-12-06 19:52:11,613] UCK [INFO]: To enable GUI, install PyQt5: pip install PyQt5
+[2025-12-06 19:52:11,613] UCK [INFO]: Kernel Status: {'kernel_id': 'uck-v1', 'uptime_seconds': 0.003998756408691406, 'is_running': True, 'agents_registered': 4, 'active_agents': ['senior-1', 'junior-1', 'sentinel-1', 'git-agent-1'], 'tasks_total': 0, 'tasks_by_status': {'pending': 0, 'running': 0, 'completed': 0, 'failed': 0}}
+[2025-12-06 19:52:11,614] UCK [INFO]: ============================================================
+[2025-12-06 19:52:11,614] UCK [INFO]: ============================================================
+[2025-12-06 19:52:11,614] UCK [INFO]: Running in headless mode. Press Ctrl+C to stop.
+[2025-12-06 19:52:22,095] UCK [INFO]: 
+Received interrupt signal
+[2025-12-06 19:52:22,095] UCK [INFO]: Shutting down Yberion OS...
+[2025-12-06 19:52:22,095] UCK [INFO]: UCKernel stopped
+[2025-12-06 19:53:00,937] UCK [INFO]: Yberion OS Orchestrator initialized (headless=False)
+[2025-12-06 19:53:00,937] UCK [INFO]: ============================================================
+[2025-12-06 19:53:00,938] UCK [INFO]: Starting Yberion OS...
+[2025-12-06 19:53:00,938] UCK [INFO]: ============================================================
+[2025-12-06 19:53:00,938] UCK [INFO]: Initializing UCK Kernel...
+[2025-12-06 19:53:00,938] UCK [INFO]: ContextManager initialized (max 512 MB)
+[2025-12-06 19:53:00,938] UCK [INFO]: TaskQueue initialized with 4 workers
+[2025-12-06 19:53:00,938] UCK [INFO]: MetricsCollector initialized
+[2025-12-06 19:53:00,938] UCK [INFO]: UCKernel initialized
+[2025-12-06 19:53:00,938] UCK [INFO]: UCKernel started
+[2025-12-06 19:53:00,939] UCK [INFO]: ✓ UCK Kernel initialized
+[2025-12-06 19:53:00,939] UCK [INFO]: Registering agents...
+[2025-12-06 19:53:00,939] UCK [INFO]: Agent registered: senior-1 (archetype: Senior)
+[2025-12-06 19:53:00,939] UCK [INFO]: Agent registered: junior-1 (archetype: Junior)
+[2025-12-06 19:53:00,939] UCK [INFO]: Agent registered: sentinel-1 (archetype: Sentinel)
+[2025-12-06 19:53:00,939] UCK [INFO]: Agent registered: git-agent-1 (archetype: GitAgent)
+[2025-12-06 19:53:00,939] UCK [INFO]: ✓ Registered 4 agents
+[2025-12-06 19:53:00,939] UCK [WARNING]: PyQt5 not available; running in headless mode
+[2025-12-06 19:53:00,939] UCK [INFO]: To enable GUI, install PyQt5: pip install PyQt5
+[2025-12-06 19:53:00,939] UCK [INFO]: Kernel Status: {'kernel_id': 'uck-v1', 'uptime_seconds': 0.0010004043579101562, 'is_running': True, 'agents_registered': 4, 'active_agents': ['senior-1', 'junior-1', 'sentinel-1', 'git-agent-1'], 'tasks_total': 0, 'tasks_by_status': {'pending': 0, 'running': 0, 'completed': 0, 'failed': 0}}
+[2025-12-06 19:53:00,939] UCK [INFO]: ============================================================
+[2025-12-06 19:53:00,939] UCK [INFO]: ✓ Yberion OS startup complete!
+[2025-12-06 19:53:00,940] UCK [INFO]: ============================================================
+[2025-12-06 19:53:00,940] UCK [INFO]: Running in headless mode. Press Ctrl+C to stop.
+[2025-12-06 19:53:15,004] UCK [INFO]: 
+Received interrupt signal
+[2025-12-06 19:53:15,004] UCK [INFO]: Shutting down Yberion OS...
+[2025-12-06 19:53:15,004] UCK [INFO]: UCKernel stopped
+[2025-12-06 19:53:15,004] UCK [INFO]: ✓ Kernel stopped
+[2025-12-06 19:53:15,004] UCK [INFO]: ✓ Yberion OS shutdown complete
+[2025-12-06 19:54:23,617] UCK [INFO]: Yberion OS Orchestrator initialized (headless=False)
+[2025-12-06 19:54:23,617] UCK [INFO]: ============================================================
+[2025-12-06 19:54:23,617] UCK [INFO]: Starting Yberion OS...
+[2025-12-06 19:54:23,617] UCK [INFO]: ============================================================
+[2025-12-06 19:54:23,617] UCK [INFO]: Initializing UCK Kernel...
+[2025-12-06 19:54:23,617] UCK [INFO]: ContextManager initialized (max 512 MB)
+[2025-12-06 19:54:23,617] UCK [INFO]: TaskQueue initialized with 4 workers
+[2025-12-06 19:54:23,617] UCK [INFO]: MetricsCollector initialized
+[2025-12-06 19:54:23,617] UCK [INFO]: UCKernel initialized
+[2025-12-06 19:54:23,618] UCK [INFO]: UCKernel started
+[2025-12-06 19:54:23,618] UCK [INFO]: ✓ UCK Kernel initialized
+[2025-12-06 19:54:23,618] UCK [INFO]: Registering agents...
+[2025-12-06 19:54:23,618] UCK [INFO]: Agent registered: senior-1 (archetype: Senior)
+[2025-12-06 19:54:23,618] UCK [INFO]: Agent registered: junior-1 (archetype: Junior)
+[2025-12-06 19:54:23,619] UCK [INFO]: Agent registered: sentinel-1 (archetype: Sentinel)
+[2025-12-06 19:54:23,619] UCK [INFO]: Agent registered: git-agent-1 (archetype: GitAgent)
+[2025-12-06 19:54:23,619] UCK [INFO]: ✓ Registered 4 agents
+[2025-12-06 19:54:23,619] UCK [INFO]: Initializing GUI...
+[2025-12-06 19:54:23,748] UCK [INFO]: Yberion OS GUI initialized
+[2025-12-06 19:54:23,748] UCK [INFO]: ✓ GUI initialized
+[2025-12-06 19:54:23,749] UCK [INFO]: Kernel Status: {'kernel_id': 'uck-v1', 'uptime_seconds': 0.13257598876953125, 'is_running': True, 'agents_registered': 4, 'active_agents': ['senior-1', 'junior-1', 'sentinel-1', 'git-agent-1'], 'tasks_total': 0, 'tasks_by_status': {'pending': 0, 'running': 0, 'completed': 0, 'failed': 0}}
+[2025-12-06 19:54:23,749] UCK [INFO]: ============================================================
+[2025-12-06 19:54:23,749] UCK [INFO]: ✓ Yberion OS startup complete!
+[2025-12-06 19:54:23,749] UCK [INFO]: ============================================================
+[2025-12-06 19:54:23,749] UCK [ERROR]: Failed to start Yberion OS: wrapped C/C++ object of type YberionOSGUI has been deleted
+Traceback (most recent call last):
+  File "D:\nexus_full_package\yberion_os_main.py", line 205, in start
+    self.gui.show()
+RuntimeError: wrapped C/C++ object of type YberionOSGUI has been deleted
+[2025-12-06 19:54:23,750] UCK [INFO]: Shutting down Yberion OS...
+[2025-12-06 19:54:23,750] UCK [INFO]: UCKernel stopped
+[2025-12-06 19:54:23,750] UCK [INFO]: ✓ Kernel stopped
+[2025-12-06 19:54:23,750] UCK [INFO]: ✓ Yberion OS shutdown complete
+[2025-12-06 19:55:24,297] UCK [INFO]: Yberion OS Orchestrator initialized (headless=False)
+[2025-12-06 19:55:24,297] UCK [INFO]: ============================================================
+[2025-12-06 19:55:24,297] UCK [INFO]: Starting Yberion OS...
+[2025-12-06 19:55:24,297] UCK [INFO]: ============================================================
+[2025-12-06 19:55:24,297] UCK [INFO]: Initializing UCK Kernel...
+[2025-12-06 19:55:24,297] UCK [INFO]: ContextManager initialized (max 512 MB)
+[2025-12-06 19:55:24,297] UCK [INFO]: TaskQueue initialized with 4 workers
+[2025-12-06 19:55:24,298] UCK [INFO]: MetricsCollector initialized
+[2025-12-06 19:55:24,298] UCK [INFO]: UCKernel initialized
+[2025-12-06 19:55:24,298] UCK [INFO]: UCKernel started
+[2025-12-06 19:55:24,298] UCK [INFO]: ✓ UCK Kernel initialized
+[2025-12-06 19:55:24,298] UCK [INFO]: Registering agents...
+[2025-12-06 19:55:24,298] UCK [INFO]: Agent registered: senior-1 (archetype: Senior)
+[2025-12-06 19:55:24,298] UCK [INFO]: Agent registered: junior-1 (archetype: Junior)
+[2025-12-06 19:55:24,298] UCK [INFO]: Agent registered: sentinel-1 (archetype: Sentinel)
+[2025-12-06 19:55:24,298] UCK [INFO]: Agent registered: git-agent-1 (archetype: GitAgent)
+[2025-12-06 19:55:24,298] UCK [INFO]: ✓ Registered 4 agents
+[2025-12-06 19:55:24,298] UCK [INFO]: Initializing GUI...
+[2025-12-06 19:55:24,310] UCK [INFO]: Yberion OS GUI initialized
+[2025-12-06 19:55:24,310] UCK [INFO]: ✓ GUI initialized
+[2025-12-06 19:55:24,311] UCK [INFO]: Kernel Status: {'kernel_id': 'uck-v1', 'uptime_seconds': 0.01320338249206543, 'is_running': True, 'agents_registered': 4, 'active_agents': ['senior-1', 'junior-1', 'sentinel-1', 'git-agent-1'], 'tasks_total': 0, 'tasks_by_status': {'pending': 0, 'running': 0, 'completed': 0, 'failed': 0}}
+[2025-12-06 19:55:24,311] UCK [INFO]: ============================================================
+[2025-12-06 19:55:24,311] UCK [INFO]: ✓ Yberion OS startup complete!
+[2025-12-06 19:55:24,311] UCK [INFO]: ============================================================
+[2025-12-06 19:55:24,311] UCK [ERROR]: Failed to start Yberion OS: wrapped C/C++ object of type YberionOSGUI has been deleted
+Traceback (most recent call last):
+  File "D:\nexus_full_package\yberion_os_main.py", line 205, in start
+    self.gui.show()
+RuntimeError: wrapped C/C++ object of type YberionOSGUI has been deleted
+[2025-12-06 19:55:24,312] UCK [INFO]: Shutting down Yberion OS...
+[2025-12-06 19:55:24,312] UCK [INFO]: UCKernel stopped
+[2025-12-06 19:55:24,312] UCK [INFO]: ✓ Kernel stopped
+[2025-12-06 19:55:24,312] UCK [INFO]: ✓ Yberion OS shutdown complete
+[2025-12-06 19:58:40,581] UCK [INFO]: Yberion OS Orchestrator initialized (headless=False)
+[2025-12-06 19:58:40,581] UCK [INFO]: ============================================================
+[2025-12-06 19:58:40,581] UCK [INFO]: Starting Yberion OS...
+[2025-12-06 19:58:40,581] UCK [INFO]: ============================================================
+[2025-12-06 19:58:40,581] UCK [INFO]: Initializing UCK Kernel...
+[2025-12-06 19:58:40,581] UCK [INFO]: ContextManager initialized (max 512 MB)
+[2025-12-06 19:58:40,581] UCK [INFO]: TaskQueue initialized with 4 workers
+[2025-12-06 19:58:40,581] UCK [INFO]: MetricsCollector initialized
+[2025-12-06 19:58:40,581] UCK [INFO]: UCKernel initialized
+[2025-12-06 19:58:40,581] UCK [INFO]: UCKernel started
+[2025-12-06 19:58:40,583] UCK [INFO]: ✓ UCK Kernel initialized
+[2025-12-06 19:58:40,583] UCK [INFO]: Registering agents...
+[2025-12-06 19:58:40,583] UCK [INFO]: Agent registered: senior-1 (archetype: Senior)
+[2025-12-06 19:58:40,583] UCK [INFO]: Agent registered: junior-1 (archetype: Junior)
+[2025-12-06 19:58:40,583] UCK [INFO]: Agent registered: sentinel-1 (archetype: Sentinel)
+[2025-12-06 19:58:40,583] UCK [INFO]: Agent registered: git-agent-1 (archetype: GitAgent)
+[2025-12-06 19:58:40,583] UCK [INFO]: ✓ Registered 4 agents
+[2025-12-06 19:58:40,583] UCK [INFO]: Initializing GUI...
+[2025-12-06 19:58:40,593] UCK [INFO]: Yberion OS GUI initialized
+[2025-12-06 19:58:40,593] UCK [INFO]: ✓ GUI initialized
+[2025-12-06 19:58:40,593] UCK [INFO]: Kernel Status: {'kernel_id': 'uck-v1', 'uptime_seconds': 0.011701345443725586, 'is_running': True, 'agents_registered': 4, 'active_agents': ['senior-1', 'junior-1', 'sentinel-1', 'git-agent-1'], 'tasks_total': 0, 'tasks_by_status': {'pending': 0, 'running': 0, 'completed': 0, 'failed': 0}}
+[2025-12-06 19:58:40,594] UCK [INFO]: ============================================================
+[2025-12-06 19:58:40,594] UCK [INFO]: ✓ Yberion OS startup complete!
+[2025-12-06 19:58:40,594] UCK [INFO]: ============================================================
+[2025-12-06 19:58:59,242] UCK [INFO]: Start task clicked
+[2025-12-06 20:04:56,243] UCK [INFO]: Start task clicked
+[2025-12-06 20:04:57,110] UCK [INFO]: Start task clicked
+[2025-12-06 20:04:57,336] UCK [INFO]: Start task clicked
+[2025-12-06 20:04:57,527] UCK [INFO]: Start task clicked
+[2025-12-06 20:04:57,730] UCK [INFO]: Start task clicked
+[2025-12-06 20:17:49,302] UCK [INFO]: Yberion OS Orchestrator initialized (headless=False)
+[2025-12-06 20:17:49,302] UCK [INFO]: ============================================================
+[2025-12-06 20:17:49,302] UCK [INFO]: Starting Yberion OS...
+[2025-12-06 20:17:49,302] UCK [INFO]: ============================================================
+[2025-12-06 20:17:49,302] UCK [INFO]: Initializing UCK Kernel...
+[2025-12-06 20:17:49,302] UCK [INFO]: ContextManager initialized (max 512 MB)
+[2025-12-06 20:17:49,302] UCK [INFO]: TaskQueue initialized with 4 workers
+[2025-12-06 20:17:49,302] UCK [INFO]: MetricsCollector initialized
+[2025-12-06 20:17:49,303] UCK [INFO]: UCKernel initialized
+[2025-12-06 20:17:49,303] UCK [INFO]: UCKernel started
+[2025-12-06 20:17:49,304] UCK [INFO]: BootOrchestrator: boot sequence started
+[2025-12-06 20:17:49,304] UCK [INFO]: BootOrchestrator: Setting up shell adapters
+[2025-12-06 20:17:49,304] UCK [INFO]: BootOrchestrator: Creating LLM cores
+[2025-12-06 20:17:49,304] UCK [INFO]: BootOrchestrator: starting metrics loop
+[2025-12-06 20:17:49,304] UCK [INFO]: BootOrchestrator: boot sequence complete
+[2025-12-06 20:17:49,304] UCK [INFO]: ✓ UCK Kernel initialized
+[2025-12-06 20:17:49,304] UCK [INFO]: Registering agents...
+[2025-12-06 20:17:49,305] UCK [INFO]: Agent registered: senior-1 (archetype: Senior)
+[2025-12-06 20:17:49,305] UCK [INFO]: Agent registered: junior-1 (archetype: Junior)
+[2025-12-06 20:17:49,305] UCK [INFO]: Agent registered: sentinel-1 (archetype: Sentinel)
+[2025-12-06 20:17:49,305] UCK [INFO]: Agent registered: git-agent-1 (archetype: GitAgent)
+[2025-12-06 20:17:49,305] UCK [INFO]: ✓ Registered 4 agents
+[2025-12-06 20:17:49,305] UCK [INFO]: Initializing GUI...
+[2025-12-06 20:17:49,314] UCK [INFO]: Yberion OS GUI initialized
+[2025-12-06 20:17:49,314] UCK [INFO]: ✓ GUI initialized
+[2025-12-06 20:17:49,314] UCK [INFO]: Kernel Status: {'kernel_id': 'uck-v1', 'uptime_seconds': 0.011113882064819336, 'is_running': True, 'agents_registered': 4, 'active_agents': ['senior-1', 'junior-1', 'sentinel-1', 'git-agent-1'], 'tasks_total': 0, 'tasks_by_status': {'pending': 0, 'running': 0, 'completed': 0, 'failed': 0}}
+[2025-12-06 20:17:49,314] UCK [INFO]: ============================================================
+[2025-12-06 20:17:49,314] UCK [INFO]: ✓ Yberion OS startup complete!
+[2025-12-06 20:17:49,314] UCK [INFO]: ============================================================
+[2025-12-06 20:18:30,728] UCK [INFO]: Start task clicked
+[2025-12-06 20:38:53,483] UCK [INFO]: Yberion OS Orchestrator initialized (headless=False)
+[2025-12-06 20:38:53,483] UCK [INFO]: ============================================================
+[2025-12-06 20:38:53,483] UCK [INFO]: Starting Yberion OS...
+[2025-12-06 20:38:53,483] UCK [INFO]: ============================================================
+[2025-12-06 20:38:53,483] UCK [INFO]: Initializing UCK Kernel...
+[2025-12-06 20:38:53,483] UCK [INFO]: ContextManager initialized (max 512 MB)
+[2025-12-06 20:38:53,483] UCK [INFO]: TaskQueue initialized with 4 workers
+[2025-12-06 20:38:53,483] UCK [INFO]: MetricsCollector initialized
+[2025-12-06 20:38:53,483] UCK [INFO]: UCKernel initialized
+[2025-12-06 20:38:53,483] UCK [INFO]: UCKernel started
+[2025-12-06 20:38:53,484] UCK [INFO]: UCKernel: task worker started
+[2025-12-06 20:38:53,484] UCK [INFO]: BootOrchestrator: boot sequence started
+[2025-12-06 20:38:53,484] UCK [INFO]: BootOrchestrator: Setting up shell adapters
+[2025-12-06 20:38:53,484] UCK [INFO]: Shell registered: windows
+[2025-12-06 20:38:53,485] UCK [INFO]: Shell registered: linux
+[2025-12-06 20:38:53,485] UCK [INFO]: Shell registered: mac
+[2025-12-06 20:38:53,485] UCK [INFO]: Shell registered: debian
+[2025-12-06 20:38:53,485] UCK [INFO]: BootOrchestrator: Creating LLM cores
+[2025-12-06 20:38:53,485] UCK [INFO]: LLM core registered: big_cpu
+[2025-12-06 20:38:53,485] UCK [INFO]: LLM core registered: small_cpu
+[2025-12-06 20:38:53,485] UCK [INFO]: LLM core registered: gpu
+[2025-12-06 20:38:53,485] UCK [INFO]: BootOrchestrator: starting metrics loop
+[2025-12-06 20:38:53,485] UCK [INFO]: BootOrchestrator: boot sequence complete
+[2025-12-06 20:38:53,485] UCK [INFO]: ✓ UCK Kernel initialized
+[2025-12-06 20:38:53,486] UCK [INFO]: Registering agents...
+[2025-12-06 20:38:53,486] UCK [INFO]: Agent registered: senior-1 (archetype: Senior)
+[2025-12-06 20:38:53,486] UCK [INFO]: Agent registered: junior-1 (archetype: Junior)
+[2025-12-06 20:38:53,486] UCK [INFO]: Agent registered: sentinel-1 (archetype: Sentinel)
+[2025-12-06 20:38:53,486] UCK [INFO]: Agent registered: git-agent-1 (archetype: GitAgent)
+[2025-12-06 20:38:53,486] UCK [INFO]: ✓ Registered 4 agents
+[2025-12-06 20:38:53,486] UCK [INFO]: Initializing GUI...
+[2025-12-06 20:38:53,496] UCK [INFO]: Yberion OS GUI initialized
+[2025-12-06 20:38:53,496] UCK [INFO]: ✓ GUI initialized
+[2025-12-06 20:38:53,496] UCK [INFO]: Kernel Status: {'kernel_id': 'uck-v1', 'uptime_seconds': 0.012515783309936523, 'is_running': True, 'agents_registered': 4, 'active_agents': ['senior-1', 'junior-1', 'sentinel-1', 'git-agent-1'], 'tasks_total': 0, 'tasks_by_status': {'pending': 0, 'running': 0, 'completed': 0, 'failed': 0}}
+[2025-12-06 20:38:53,496] UCK [INFO]: ============================================================
+[2025-12-06 20:38:53,496] UCK [INFO]: ✓ Yberion OS startup complete!
+[2025-12-06 20:38:53,496] UCK [INFO]: ============================================================
+[2025-12-06 20:38:53,497] UCK [INFO]: TaskProgressBridge started

@@ -1,0 +1,35 @@
+{
+  "backends": {
+    "ollama": true,
+    "openai": false,
+    "claude": false
+  },
+  "ollama": {
+    "api_url": "http://localhost:11434",
+    "timeout": 60,
+    "max_retries": 3,
+    "models": {
+      "senior": "llama2",
+      "junior": "neural-chat",
+      "sentinel": "mistral",
+      "gitAgent": "neural-chat"
+    },
+    "stream": false
+  },
+  "openai": {
+    "base_url": "https://api.openai.com/v1",
+    "timeout": 60,
+    "models": {
+      "senior": "gpt-4",
+      "junior": "gpt-3.5-turbo",
+      "sentinel": "gpt-4",
+      "gitAgent": "gpt-3.5-turbo"
+    }
+  },
+  "routing": {
+    "senior": "ollama_big",
+    "junior": "ollama_small",
+    "sentinel": "ollama_mid",
+    "gitAgent": "ollama_small"
+  }
+}

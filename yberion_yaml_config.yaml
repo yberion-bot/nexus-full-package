@@ -1,0 +1,35 @@
+# yberion.yaml  – LM-Studio / internal routing config
+name: yberion
+description: "YBERION multi-tier inference gateway"
+
+models:
+  - name: yberion-l1   # tier-1 (lightweight) model
+    endpoint: http://localhost:8000/v1/models/l1
+    max_tokens: 1024
+    device: cpu
+    quantization: int8
+
+  - name: yberion-l2   # tier-2 (mid-range) model
+    endpoint: http://localhost:8001/v1/models/l2
+    max_tokens: 2048
+    device: gpu
+    vram_limit_gb: 6
+    quantization: int8
+
+  - name: yberion-h1   # tier-3 (heavy) model
+    endpoint: http://localhost:8002/v1/models/h1
+    max_tokens: 4096
+    device: gpu
+    vram_limit_gb: 12
+    quantization: int8
+
+routing:
+  strategy: keyword
+  fallback: yberion-l2
+  rules:
+    - pattern: "(?i)(translate|summarize|summary|résumé|resumen)"
+      target: yberion-l2
+    - pattern: "(?i)(explain|reason|analysis|detail|deep)"
+      target: yberion-h1
+    - pattern: "(?i)(hello|hi|greetings)"
+      target: yberion-l1

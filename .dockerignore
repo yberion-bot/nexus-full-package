@@ -1,0 +1,115 @@
+# 1. Version control
+.git/
+.gitignore
+.svn/
+.hg/
+
+# 2. Node.js
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# 3. Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+
+# 4. Go
+/vendor/
+*.test
+.go-cache/
+
+# 5. Java
+/target/
+*.class
+.gradle/
+
+# 6. IDE/editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 7. Build outputs
+/dist/
+/build/
+/out/
+
+# 8. Test files and directories
+test/
+tests/
+*_test.go
+
+# 9. Debug and log files
+debug/
+*.log
+
+# 10. Environment and secrets
+.env*
+*.env
+*.pem
+*.key
+*.crt
+config.local.*
+*.local.yml
+
+# 11. Project-specific patterns
+# Documentation
+/docs/
+*.md
+README*
+DOCUMENTATION_INDEX.md
+API_REFERENCE.md
+Changelog*.txt
+FINAL_COMPLETION_STATUS.md
+
+# Docker files
+Dockerfile*
+docker-compose*
+
+# Temporary and local files
+tmp/
+temp/
+*.tmp
+.local/
+local/
+
+# 12. Miscellaneous
+*.dll
+*.adoc
+*.vim
+
+# 13. Amazon Q and virtual environments
+.amazonq/
+.venv/
+
+# 14. Other common cache and config
+.cache/
+coverage/
+
+# 15. Exclude binary and compiled files
+*.exe
+*.o
+*.so
+*.a
+*.out
+
+# 16. Exclude backup files
+*~
+*.bak
+
+# 17. Exclude system files
+.DS_Store
+Thumbs.db
+
+# 18. Exclude test coverage and reports
+coverage.xml
+*.cover
+
+# 19. Exclude miscellaneous hidden files
+*.orig
+
+# End of .dockerignore
